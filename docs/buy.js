@@ -10,7 +10,7 @@
 // Profilink・TouchRotator と同じ Paddle アカウントなら、Profilink の site/buy.js と同じ値。
 const PADDLE_TOKEN = "live_caa95e53994f8145b0400f7618d";
 // Copynook（98 円・買い切り）の価格 ID。Paddle で商品と価格を作ったら入れる（pri_…）。
-const PADDLE_PRICE = "";
+const PADDLE_PRICE = "pri_01mav0r0e4an60j9ybswcc0tpp";
 // ▲▲ ここまで ▲▲
 // ページは日本語だけ。
 const LANG = "ja";
